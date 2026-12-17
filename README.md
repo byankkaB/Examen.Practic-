@@ -1,1 +1,1 @@
-# Examen.Practic-
+# Examen.Practică
